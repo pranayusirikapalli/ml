@@ -1,0 +1,10 @@
+column,n_str,n_recovered,n_marker
+outcome,326,326,0
+diabetes_pedigree,119,119,0
+bmi,106,85,21
+blood_pressure,80,67,30
+glucose,85,66,34
+pregnancies,68,43,25
+insulin,16,16,47
+skin_thickness,0,0,0
+age,0,0,0

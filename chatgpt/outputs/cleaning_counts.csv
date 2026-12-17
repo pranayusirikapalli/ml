@@ -1,0 +1,11 @@
+Column,Recovered_strings,Markers_to_missing
+Pregnancies,43,25
+glucose_level (mg/dL),66,34
+Blood Pressure,67,30
+SKIN_THICKNESS,0,0
+Insulin (mu U/ml),16,47
+BMI,85,21
+Diabetes_Pedigree_Func,119,0
+Age,0,0
+Outcome / Target,326,0
+TOTAL,722,157

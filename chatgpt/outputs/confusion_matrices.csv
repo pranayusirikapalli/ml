@@ -1,0 +1,9 @@
+split,model,fit,TN,FP,FN,TP
+80_train_20_test,Random Forest,default,80,21,19,35
+80_train_20_test,Random Forest,grid_search_best,82,19,22,32
+80_train_20_test,XGBoost,default,81,20,20,34
+80_train_20_test,XGBoost,grid_search_best,81,20,23,31
+62_train_38_test,Random Forest,default,158,34,41,62
+62_train_38_test,Random Forest,grid_search_best,164,28,49,54
+62_train_38_test,XGBoost,default,151,41,42,61
+62_train_38_test,XGBoost,grid_search_best,160,32,46,57

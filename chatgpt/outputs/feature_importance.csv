@@ -1,0 +1,14 @@
+feature,importance
+numeric__glucose_level (mg/dL),0.27546724910325115
+numeric__BMI,0.1554792080427872
+numeric__Age,0.12985362895246483
+numeric__Diabetes_Pedigree_Func,0.08206839476764471
+numeric__Pregnancies,0.07809269107422871
+numeric__Blood Pressure,0.06651196140610562
+numeric__Insulin (mu U/ml),0.06040103760873621
+numeric__SKIN_THICKNESS,0.060178839312801324
+biological_missing__missingindicator_Insulin (mu U/ml),0.043444197760432485
+biological_missing__missingindicator_SKIN_THICKNESS,0.02724945313208724
+biological_missing__missingindicator_glucose_level (mg/dL),0.01221358266536297
+biological_missing__missingindicator_Blood Pressure,0.008351451644535796
+biological_missing__missingindicator_BMI,0.0006883417824647037
